@@ -119,7 +119,17 @@ a:hover {
 }
 
 .exhibit-media.single {
+  grid-template-columns: minmax(0, 500px);
+}
+
+.exhibit-media.home {
   grid-template-columns: minmax(0, 700px);
+}
+
+img {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none; /* stops the iPhone long-press save menu */
+  user-select: none;
 }
 
 .media-item img {
@@ -242,6 +252,18 @@ a:hover img {
 /* Hide the project links when collapsed */
 .section.collapsed li:not(.section-title) {
   display: none;
+}
+
+/* Social icon */
+.social a {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.social a:hover {
+  text-decoration: none;
+  opacity: 0.6;
 }
 
 /* Mobile layout */

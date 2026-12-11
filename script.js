@@ -21,6 +21,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape") setMenu(false);
   });
 
+    /* ---------- Discourage image saving ---------- */
+  document.addEventListener("contextmenu", e => {
+    if (e.target.tagName === "IMG") e.preventDefault();
+  });
+
+  document.addEventListener("dragstart", e => {
+    if (e.target.tagName === "IMG") e.preventDefault();
+  });
+
   /* ---------- Collapsible sections ---------- */
   const collapsibles = document.querySelectorAll(".section.collapsible");
 
